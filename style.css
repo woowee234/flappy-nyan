@@ -1,0 +1,144 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  width: 100%;
+  height: 100%;
+  background: #09132b;
+  display: grid;
+  place-items: center;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  color: #fff;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.shell {
+  position: relative;
+  width: min(480px, 94vw);
+  height: min(640px, 92vh);
+  aspect-ratio: 3 / 4;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.7);
+  background: #0f275c;
+}
+
+#game {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: manipulation;
+}
+
+.hud {
+  position: relative;
+  z-index: 2;
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  pointer-events: none;
+}
+
+.score-box {
+  text-shadow: 0 3px 0 rgba(0, 0, 0, 0.65);
+}
+
+#score {
+  font-size: 40px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+#best {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  opacity: 0.9;
+  margin-top: 2px;
+}
+
+.hud-btns {
+  display: flex;
+  gap: 6px;
+  pointer-events: auto;
+}
+
+.hud-btns button {
+  background: rgba(9, 19, 43, 0.78);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 8px;
+  padding: 6px 9px;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: none;
+  place-items: center;
+  background: rgba(7, 15, 36, 0.62);
+  backdrop-filter: blur(2px);
+  padding: 20px;
+}
+
+.overlay.is-open {
+  display: grid;
+}
+
+.card {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 24px 26px;
+  border-radius: 14px;
+  background: rgba(12, 24, 56, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.kicker {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: #9be7ff;
+}
+
+#title {
+  font-size: 32px;
+  letter-spacing: 0.06em;
+  text-shadow: 0 3px 0 #ff4d8d;
+}
+
+#subtitle {
+  font-size: 13px;
+  color: #dce7ff;
+}
+
+#start-btn {
+  margin-top: 6px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 10px;
+  background: #ff6ea8;
+  color: #160924;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #ad2b63;
+}
+
+#start-btn:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #ad2b63;
+}

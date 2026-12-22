@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flappy Nyan Cat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <canvas id="game" width="480" height="640"></canvas>
+
+    <div class="hud">
+      <div class="score-box">
+        <div id="score">0</div>
+        <div id="best">BEST 0</div>
+      </div>
+      <div class="hud-btns">
+        <button id="music-btn" type="button">BGM: ON</button>
+        <button id="sfx-btn" type="button">SFX: ON</button>
+      </div>
+    </div>
+
+    <div id="overlay" class="overlay is-open">
+      <div class="card">
+        <p class="kicker">SPACE / CLICK / TAP</p>
+        <h1 id="title">FLAPPY NYAN</h1>
+        <p id="subtitle">Ride the rainbow through the pillars.</p>
+        <button id="start-btn" type="button">PLAY</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
